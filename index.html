@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="day">
+    <div class="nav">
+        <a href="index.html?city=Belgrade">Belgrade</a>
+        <a href="index.html?city=New-York">New York</a>
+        <a href="index.html?city=London">London</a>
+        <a href="index.html?city=Tokyo">Tokyo</a>
+    </div>
+
+    <video id="video-background" autoplay muted loop playsinline preload="none">
+        <source src="pictures/124280-730508591_small.mp4" type="video/mp4">
+    </video>
+    <h1>Weather App</h1>
+
+    <div class="search-container">
+        <label>City:</label>
+        <div class="autocomplete-container">
+            <input id="city" type="text" placeholder="Enter city name">
+            <ul id="suggestions" class="suggestions"></ul>
+        </div>
+        <button id="search" type="submit">Search</button>
+    </div>
+
+    <div class="carousel-wrapper">
+        <div class="controls">
+            <input type="radio" name="position" id="pos1" />
+            <label for="pos1">Yesterday</label>
+
+            <input type="radio" name="position" id="pos2" checked/>
+            <label for="pos2">Today</label>
+
+            <input type="radio" name="position" id="pos3" />
+            <label for="pos3">Tomorrow</label>
+
+            <input type="radio" name="position" id="pos4" />
+            <label for="pos4">Day After</label>
+        </div>
+        <div id="carousel">
+            <button id="prev-btn" class="nav-btn">‹</button>
+            <div class="item weather-card" id="yesterday-weather">
+                <p class="date-label"></p>
+                <p class="weather-icon"></p>
+                <p class="weather-description"></p>
+                <p class="temperature"></p>
+            </div>
+            <div class="item weather-card" id="today-weather">
+                <p class="date-label"></p>
+                <p id="local_time"></p>
+                <p class="sun-event"></p>
+                <p class="weather-icon"></p>
+                <p class="temperature"></p>
+                <p class="precipitation"></p>
+                <p class="precipitation-probability"></p>
+                <p class="cloud-cover"></p>
+            </div>
+            <div class="item weather-card" id="tomorrow-weather">
+                <p class="date-label"></p>
+                <p class="weather-icon"></p>
+                <p class="weather-description"></p>
+                <p class="temperature"></p>
+            </div>
+            <div class="item weather-card" id="day-after-weather">
+                <p class="date-label"></p>
+                <p class="weather-icon"></p>
+                <p class="weather-description"></p>
+                <p class="temperature"></p>
+            </div>
+            <button id="next-btn" class="nav-btn">›</button>
+        </div>
+
+
+    </div>
+
+    <script src="js/script.js" type="module"></script>
+</body>
+</html>
